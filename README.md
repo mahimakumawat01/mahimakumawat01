@@ -449,7 +449,7 @@ Techno India NJR Institute of Technology
 
 <br><br>
 
-<img width="75%" src="https://streak-stats.demolab.com/?user=mahimakumawat01&hide_border=true&background=080D0A&ring=00FF41&fire=00FF41&currStreakLabel=00FF41&sideLabels=E5F5E9&dates=9CA3AF"/>
+<img width="75%" src="https://streak-stats.demolab.com/?user=mahimakumawat01&hide_border=true&background=080D0A&ring=00FF41&fire=00FF41&currStreakLabel=00FF41&sideLabels=FFFFFF&dates=FFFFFF&sideNums=FFFFFF&currStreakNum=00FF41"/>
 
 </div>
 

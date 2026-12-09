@@ -1,203 +1,264 @@
 
-<!--
-  MAHIMA KUMAWAT | CYBERSECURITY PROFILE
-  Theme: Emerald Cyberpunk | SOC + DFIR
--->
+<!-- ===================================================== -->
+<!-- MAHIMA KUMAWAT | MIDNIGHT CYBER PROFILE README         -->
+<!-- Theme: Navy | Mint | Cyan | Lavender | Champagne Gold  -->
+<!-- ===================================================== -->
 
 <div align="center">
 
 <!-- HERO BANNER -->
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=260&color=0:020617,35:003B2A,70:008F45,100:00FF88&text=MAHIMA%20KUMAWAT&fontSize=48&fontColor=FFFFFF&fontAlignY=45&desc=CYBERSECURITY%20%7C%20SOC%20%7C%20DIGITAL%20FORENSICS&descSize=15&descAlignY=65&animation=fadeIn" />
-
-<br/>
-
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=00FF88&center=true&vCenter=true&width=700&lines=Cybersecurity+Enthusiast;SOC+%26+DFIR+Learner;Security+Monitoring+%7C+Log+Analysis;Digital+Forensics+%7C+Incident+Response;Building+Tools+for+a+Safer+Digital+World" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=220&color=0:101A32,45:173B58,75:246B70,100:55E6C1&text=MAHIMA%20KUMAWAT&fontSize=48&fontColor=F8FAFC&fontAlignY=42&desc=CYBERSECURITY%20%7C%20SOC%20%7C%20DIGITAL%20FORENSICS&descSize=15&descAlignY=65&animation=fadeIn" />
 
 <br/>
 
-[![GitHub followers](https://img.shields.io/github/followers/mahimakumawat01?style=for-the-badge&logo=github&color=003B2A&labelColor=020617)](https://github.com/mahimakumawat01)
-[![GitHub stars](https://img.shields.io/github/stars/mahimakumawat01?style=for-the-badge&logo=github&color=008F45&labelColor=020617)](https://github.com/mahimakumawat01)
-[![Profile Views](https://komarev.com/ghpvc/?username=mahimakumawat01&style=for-the-badge&color=008F45&label=PROFILE+VIEWS)](https://github.com/mahimakumawat01)
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=17&duration=3000&pause=1000&color=55E6C1&center=true&vCenter=true&width=650&lines=Security+Operations+%7C+SOC;Digital+Forensics+%26+Incident+Response;Log+Analysis+%7C+Threat+Investigation;Learning+%7C+Building+%7C+Securing" />
+
+<br/><br/>
+
+[![GitHub](https://img.shields.io/badge/GitHub-101A32?style=for-the-badge&logo=github&logoColor=55E6C1)](https://github.com/mahimakumawat01)
+[![Cybersecurity](https://img.shields.io/badge/Cybersecurity-173B58?style=for-the-badge&logo=hackthebox&logoColor=55E6C1)](https://github.com/mahimakumawat01)
+[![Focus](https://img.shields.io/badge/Focus-SOC%20%26%20DFIR-246B70?style=for-the-badge&logoColor=white)](https://github.com/mahimakumawat01)
 
 <br/>
 
-**`SECURE • INVESTIGATE • ANALYZE • DEFEND`**
+**INVESTIGATE. ANALYZE. DEFEND.**
 
 </div>
 
 ---
 
-## `01` // WHOAMI
+## `01` &nbsp; ABOUT ME
 
-```bash
-┌──(mahima㉿cybersecurity)-[~]
-└─$ whoami
-```
+<img align="right" width="120" src="https://img.shields.io/badge/STATUS-LEARNING-55E6C1?style=for-the-badge&labelColor=101A32" />
 
-Hi! I'm **Mahima Kumawat**, a Computer Science and Engineering student passionate about cybersecurity, particularly **Security Operations Center (SOC), Digital Forensics and Incident Response (DFIR).**
+Hello! I'm **Mahima Kumawat**, a Computer Science and Engineering student passionate about cybersecurity.
 
-I enjoy understanding how cyber threats work, analyzing security events, investigating suspicious activities, and building practical security tools.
+My primary interests are **Security Operations Center (SOC), Digital Forensics and Incident Response (DFIR)**.
+
+I enjoy analyzing security logs, investigating suspicious activities, understanding attack patterns, and developing practical security tools.
 
 - 🎓 B.Tech in Computer Science & Engineering
-- 🛡️ Interested in SOC Operations & Digital Forensics
-- 🔍 Learning Security Monitoring, Log Analysis & Incident Response
+- 🛡️ Interested in SOC Operations and DFIR
+- 🔍 Learning security monitoring and threat investigation
 - 💻 Exploring Python for cybersecurity automation
 - 🚀 Building practical cybersecurity projects
 - 🎯 Aspiring SOC Analyst / DFIR Analyst
 
-```python
-class CyberSecurityAnalyst:
-    def __init__(self):
-        self.name = "Mahima Kumawat"
-        self.interests = ["SOC", "DFIR", "Cybersecurity"]
-        self.focus = [
-            "Security Monitoring",
-            "Log Analysis",
-            "Digital Forensics",
-            "Incident Response"
-        ]
-        self.learning = ["Python", "AI Security"]
+<br clear="right"/>
 
-    def mission(self):
-        return "Learn. Investigate. Secure. Repeat."
+### A little about my mindset
+
+```python
+class Mahima:
+    name = "Mahima Kumawat"
+    interests = ["SOC", "DFIR", "Cybersecurity"]
+
+    skills = [
+        "Security Monitoring",
+        "Log Analysis",
+        "Digital Forensics",
+        "Incident Response"
+    ]
+
+    currently_learning = [
+        "Advanced Splunk",
+        "Windows Forensics",
+        "Python Automation",
+        "AI in Cybersecurity"
+    ]
+
+    goal = "Become a skilled cybersecurity professional"
 ```
 
 ---
 
-## `02` // AREAS OF INTEREST
+## `02` &nbsp; CYBERSECURITY FOCUS
 
-<div align="center">
+<table>
+<tr>
+<td width="50%" valign="top">
 
-| 🛡️ SOC Operations | 🔍 Digital Forensics |
-|:---:|:---:|
-| Security Monitoring | Evidence Analysis |
-| Log Analysis | Windows Forensics |
-| SIEM Investigation | Incident Investigation |
-| Threat Detection | Timeline Analysis |
-| Incident Response | Artifact Analysis |
+### 🛡️ SOC Operations
 
-</div>
+- Security Monitoring
+- SIEM & Log Analysis
+- Event Investigation
+- Threat Detection
+- Network Traffic Analysis
+- Incident Response
 
----
+</td>
+<td width="50%" valign="top">
 
-## `03` // TECHNICAL ARSENAL
+### 🔎 Digital Forensics & DFIR
 
-### 🟢 Security & Monitoring
+- Windows Event Analysis
+- Digital Evidence Analysis
+- File System Forensics
+- Incident Investigation
+- Timeline Analysis
+- Artifact Examination
 
-<p align="left">
-<img src="https://img.shields.io/badge/Splunk-000000?style=for-the-badge&logo=splunk&logoColor=00FF88"/>
-<img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white"/>
-<img src="https://img.shields.io/badge/Nmap-004B87?style=for-the-badge&logoColor=white"/>
-<img src="https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge&logo=metasploit&logoColor=white"/>
-<img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white"/>
-</p>
-
-### 🟢 Digital Forensics & Investigation
-
-<p align="left">
-<img src="https://img.shields.io/badge/Autopsy-003B2A?style=for-the-badge&logoColor=white"/>
-<img src="https://img.shields.io/badge/Digital_Forensics-006B45?style=for-the-badge&logoColor=white"/>
-<img src="https://img.shields.io/badge/Incident_Response-004D36?style=for-the-badge&logoColor=white"/>
-<img src="https://img.shields.io/badge/Log_Analysis-008F45?style=for-the-badge&logoColor=white"/>
-</p>
-
-### 🟢 Programming & Development
-
-<p align="left">
-<img src="https://skillicons.dev/icons?i=python,c,cpp,bash,powershell,linux,windows,git,github,vscode&theme=dark"/>
-</p>
-
-### 🟢 Currently Exploring
-
-<p align="left">
-<img src="https://img.shields.io/badge/Python_Automation-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/AI_in_Cybersecurity-003B2A?style=for-the-badge&logoColor=00FF88"/>
-<img src="https://img.shields.io/badge/Threat_Hunting-006B45?style=for-the-badge&logoColor=white"/>
-<img src="https://img.shields.io/badge/Windows_Forensics-0078D4?style=for-the-badge&logo=windows&logoColor=white"/>
-</p>
+</td>
+</tr>
+</table>
 
 ---
 
-## `04` // FEATURED PROJECTS
+## `03` &nbsp; TECHNICAL TOOLKIT
 
-<div align="center">
+### Security & Network Analysis
 
-<a href="https://github.com/mahimakumawat01/Security-Hygiene-Scanner">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=mahimakumawat01&repo=Security-Hygiene-Scanner&theme=chartreuse-dark&hide_border=true&bg_color=020617&title_color=00FF88&icon_color=00FF88"/>
-</a>
+<p>
+<img src="https://img.shields.io/badge/Splunk-101A32?style=flat-square&logo=splunk&logoColor=55E6C1"/>
+<img src="https://img.shields.io/badge/Wireshark-101A32?style=flat-square&logo=wireshark&logoColor=38BDF8"/>
+<img src="https://img.shields.io/badge/Nmap-101A32?style=flat-square&logoColor=55E6C1"/>
+<img src="https://img.shields.io/badge/Metasploit-101A32?style=flat-square&logo=metasploit&logoColor=38BDF8"/>
+<img src="https://img.shields.io/badge/Burp_Suite-101A32?style=flat-square&logo=burpsuite&logoColor=F59E0B"/>
+</p>
 
-</div>
+### Digital Forensics
+
+<p>
+<img src="https://img.shields.io/badge/Autopsy-173B58?style=flat-square&logoColor=55E6C1"/>
+<img src="https://img.shields.io/badge/Windows_Event_Logs-173B58?style=flat-square&logo=windows&logoColor=38BDF8"/>
+<img src="https://img.shields.io/badge/Sysmon-173B58?style=flat-square&logo=windows&logoColor=55E6C1"/>
+<img src="https://img.shields.io/badge/Incident_Response-173B58?style=flat-square&logoColor=A78BFA"/>
+</p>
+
+### Programming & Development
+
+<p>
+<img src="https://img.shields.io/badge/Python-101A32?style=flat-square&logo=python&logoColor=FFD43B"/>
+<img src="https://img.shields.io/badge/C-101A32?style=flat-square&logo=c&logoColor=38BDF8"/>
+<img src="https://img.shields.io/badge/C++-101A32?style=flat-square&logo=cplusplus&logoColor=38BDF8"/>
+<img src="https://img.shields.io/badge/Bash-101A32?style=flat-square&logo=gnubash&logoColor=55E6C1"/>
+<img src="https://img.shields.io/badge/PowerShell-101A32?style=flat-square&logo=powershell&logoColor=38BDF8"/>
+<img src="https://img.shields.io/badge/Git-101A32?style=flat-square&logo=git&logoColor=F97316"/>
+<img src="https://img.shields.io/badge/GitHub-101A32?style=flat-square&logo=github&logoColor=F8FAFC"/>
+<img src="https://img.shields.io/badge/Linux-101A32?style=flat-square&logo=linux&logoColor=F8FAFC"/>
+</p>
+
+### Currently Exploring
+
+<p>
+<img src="https://img.shields.io/badge/Threat_Hunting-246B70?style=flat-square&logoColor=white"/>
+<img src="https://img.shields.io/badge/AI_in_Cybersecurity-246B70?style=flat-square&logo=openai&logoColor=white"/>
+<img src="https://img.shields.io/badge/Python_Automation-246B70?style=flat-square&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/Windows_Forensics-246B70?style=flat-square&logo=windows&logoColor=white"/>
+</p>
+
+---
+
+## `04` &nbsp; EXPERIENCE & LEARNING
+
+### Cyber Vaahini Program
+
+Participated in the Cyber Vaahini program in Mumbai, gaining practical exposure to cybersecurity concepts and activities.
+
+**Learning areas:**
+- Digital Forensics
+- SOC Operations
+- Security Monitoring
+- Cybersecurity Investigation
+
+---
+
+## `05` &nbsp; FEATURED PROJECTS
+
+<table>
+<tr>
+<td width="100%" valign="top">
 
 ### 🔐 Security Hygiene Scanner
 
-A cross-platform defensive security tool designed to identify system security misconfigurations and improve overall security hygiene.
+<sup>PYTHON · SYSTEM SECURITY · CLI</sup>
+
+A cross-platform defensive security tool designed to identify system security misconfigurations and improve security hygiene.
 
 **Key Features**
-- System security checks
-- Firewall and antivirus status checks
-- Security configuration assessment
-- Risk-based findings
-- HTML security reports
+- System security assessment
+- Firewall and antivirus checks
+- Risk-based security findings
 - Windows and Linux support
+- HTML security reports
+- Read-only scanning approach
 
-**Tech Stack:** Python | CLI | System Security | PyInstaller
+<a href="https://github.com/mahimakumawat01/Security-Hygiene-Scanner">
+<img src="https://img.shields.io/badge/EXPLORE_PROJECT-55E6C1?style=for-the-badge&logo=github&logoColor=101A32"/>
+</a>
 
-[![Repository](https://img.shields.io/badge/VIEW_PROJECT-00FF88?style=for-the-badge&logo=github&logoColor=black)](https://github.com/mahimakumawat01/Security-Hygiene-Scanner)
+</td>
+</tr>
+</table>
+
+### More projects
+
+Explore my repositories for more cybersecurity experiments, tools and learning projects.
+
+<a href="https://github.com/mahimakumawat01?tab=repositories">
+<img src="https://img.shields.io/badge/VIEW_ALL_REPOSITORIES-38BDF8?style=for-the-badge&logo=github&logoColor=101A32"/>
+</a>
 
 ---
 
-## `05` // GITHUB ANALYTICS
+## `06` &nbsp; GITHUB STATISTICS
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=mahimakumawat01&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=020617&title_color=00FF88&icon_color=00FF88&text_color=C9D1D9"/>
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=mahimakumawat01&show_icons=true&hide_border=true&bg_color=101A32&title_color=55E6C1&icon_color=38BDF8&text_color=E2E8F0&ring_color=A78BFA"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mahimakumawat01&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=020617&title_color=00FF88&text_color=C9D1D9"/>
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mahimakumawat01&layout=compact&hide_border=true&bg_color=101A32&title_color=55E6C1&text_color=E2E8F0"/>
 
-<br/>
+<br/><br/>
 
-<img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=mahimakumawat01&theme=dark&hide_border=true&background=020617&ring=00FF88&fire=00FF88&currStreakLabel=00FF88"/>
+<img width="85%" src="https://streak-stats.demolab.com?user=mahimakumawat01&hide_border=true&background=101A32&ring=55E6C1&fire=F0C987&currStreakLabel=55E6C1&sideLabels=38BDF8&currStreakNum=F8FAFC&sideNums=F8FAFC&dates=AAB8CC"/>
 
 </div>
 
 ---
 
-## `06` // CONTRIBUTION ACTIVITY
+## `07` &nbsp; CONTRIBUTION ACTIVITY
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=mahimakumawat01&bg_color=020617&color=00FF88&line=00FF88&point=FFFFFF&area=true&hide_border=true&custom_title=CYBERSECURITY%20DEVELOPMENT%20ACTIVITY"/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=mahimakumawat01&bg_color=101A32&color=55E6C1&line=38BDF8&point=A78BFA&area=true&hide_border=true&custom_title=MY%20DEVELOPMENT%20ACTIVITY"/>
 
 </div>
 
 ---
 
-## `07` // CURRENT OBJECTIVES
+## `08` &nbsp; CURRENT OBJECTIVES
 
 ```text
-[+] Strengthening SOC investigation skills
-[+] Practicing advanced Splunk queries
-[+] Learning Windows Security Event Analysis
-[+] Exploring Digital Forensics & Incident Response
-[+] Improving Python for security automation
-[+] Building practical cybersecurity projects
-[+] Exploring AI-powered cybersecurity
+[01] Strengthening SOC investigation skills
+[02] Practicing advanced Splunk queries
+[03] Learning Windows Security Event Analysis
+[04] Exploring Digital Forensics & Incident Response
+[05] Improving Python for security automation
+[06] Building practical cybersecurity tools
+[07] Exploring AI-powered cybersecurity
 ```
 
 ---
 
-## `08` // CONNECT WITH ME
+## `09` &nbsp; LET'S CONNECT
 
 <div align="center">
 
+I'm always interested in connecting with cybersecurity enthusiasts, developers and professionals.
+
+<br/>
+
 <a href="https://github.com/mahimakumawat01">
-<img src="https://img.shields.io/badge/GitHub-020617?style=for-the-badge&logo=github&logoColor=00FF88"/>
+<img src="https://img.shields.io/badge/GitHub-101A32?style=for-the-badge&logo=github&logoColor=55E6C1"/>
 </a>
 
-<a href="https://www.linkedin.com/">
-<img src="https://img.shields.io/badge/LinkedIn-020617?style=for-the-badge&logo=linkedin&logoColor=00FF88"/>
-</a>
+<!-- Add your actual LinkedIn profile URL when ready -->
+
+<br/><br/>
+
+**Open to learning, collaboration and cybersecurity opportunities.**
 
 </div>
 
@@ -205,12 +266,10 @@ A cross-platform defensive security tool designed to identify system security mi
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:003B2A,100:00FF88&height=120&section=footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:55E6C1,45:246B70,100:101A32&height=110&section=footer"/>
 
-### `DEFEND THE DIGITAL WORLD.`
+### `THINK SECURE. STAY CURIOUS.`
 
-**Learning Every Day. Securing Every Byte.**
-
-<sub>Designed with 💚 by Mahima Kumawat</sub>
+<sub>Crafted with passion by Mahima Kumawat 💙</sub>
 
 </div>

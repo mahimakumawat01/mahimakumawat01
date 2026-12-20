@@ -6,7 +6,7 @@
 
 <div align="center">
 
-<!-- HERO BANNER -->
+<!-- HERO BANNER -->   
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=220&color=0:101A32,45:173B58,75:246B70,100:55E6C1&text=MAHIMA%20KUMAWAT&fontSize=48&fontColor=F8FAFC&fontAlignY=42&desc=CYBERSECURITY%20%7C%20SOC%20%7C%20DIGITAL%20FORENSICS&descSize=15&descAlignY=65&animation=fadeIn" />
 
 <br/>
